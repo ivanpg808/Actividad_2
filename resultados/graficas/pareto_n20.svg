@@ -1,0 +1,63 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='440' viewBox='0 0 720 440'>
+<rect width='100%' height='100%' fill='white'/>
+<text x='360' y='28' text-anchor='middle' font-size='17' font-weight='bold' font-family='Arial,Helvetica,sans-serif'>Frontera de Pareto - n20 (réplica 1)</text>
+<text x='310' y='425' text-anchor='middle' font-size='13' font-family='Arial,Helvetica,sans-serif'>Distancia total (km)</text>
+<text transform='translate(20,215) rotate(-90)' text-anchor='middle' font-size='13' font-family='Arial,Helvetica,sans-serif'>Riesgo acumulado</text>
+<line x1='80.00' x2='80.00' y1='50' y2='380' stroke='#eee'/><line x1='80' x2='540' y1='380.00' y2='380.00' stroke='#eee'/><text x='80.00' y='398' text-anchor='middle' font-size='11' font-family='Arial,Helvetica,sans-serif'>44.2</text><text x='74' y='384.00' text-anchor='end' font-size='11' font-family='Arial,Helvetica,sans-serif'>10.37</text>
+<line x1='172.00' x2='172.00' y1='50' y2='380' stroke='#eee'/><line x1='80' x2='540' y1='314.00' y2='314.00' stroke='#eee'/><text x='172.00' y='398' text-anchor='middle' font-size='11' font-family='Arial,Helvetica,sans-serif'>51.8</text><text x='74' y='318.00' text-anchor='end' font-size='11' font-family='Arial,Helvetica,sans-serif'>12.54</text>
+<line x1='264.00' x2='264.00' y1='50' y2='380' stroke='#eee'/><line x1='80' x2='540' y1='248.00' y2='248.00' stroke='#eee'/><text x='264.00' y='398' text-anchor='middle' font-size='11' font-family='Arial,Helvetica,sans-serif'>59.4</text><text x='74' y='252.00' text-anchor='end' font-size='11' font-family='Arial,Helvetica,sans-serif'>14.71</text>
+<line x1='356.00' x2='356.00' y1='50' y2='380' stroke='#eee'/><line x1='80' x2='540' y1='182.00' y2='182.00' stroke='#eee'/><text x='356.00' y='398' text-anchor='middle' font-size='11' font-family='Arial,Helvetica,sans-serif'>67.1</text><text x='74' y='186.00' text-anchor='end' font-size='11' font-family='Arial,Helvetica,sans-serif'>16.88</text>
+<line x1='448.00' x2='448.00' y1='50' y2='380' stroke='#eee'/><line x1='80' x2='540' y1='116.00' y2='116.00' stroke='#eee'/><text x='448.00' y='398' text-anchor='middle' font-size='11' font-family='Arial,Helvetica,sans-serif'>74.7</text><text x='74' y='120.00' text-anchor='end' font-size='11' font-family='Arial,Helvetica,sans-serif'>19.05</text>
+<line x1='540.00' x2='540.00' y1='50' y2='380' stroke='#eee'/><line x1='80' x2='540' y1='50.00' y2='50.00' stroke='#eee'/><text x='540.00' y='398' text-anchor='middle' font-size='11' font-family='Arial,Helvetica,sans-serif'>82.3</text><text x='74' y='54.00' text-anchor='end' font-size='11' font-family='Arial,Helvetica,sans-serif'>21.22</text>
+<rect x='80' y='50' width='460' height='330' fill='none' stroke='#444'/>
+<circle cx='172.82' cy='198.53' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='178.82' y='193.53' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='177.76' cy='247.52' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='183.76' y='242.52' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='180.20' cy='249.28' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='186.20' y='244.28' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='200.08' cy='254.80' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='206.08' y='249.80' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='202.52' cy='256.56' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='208.52' y='251.56' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='172.57' cy='184.85' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='178.57' y='179.85' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='177.51' cy='233.84' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='183.51' y='228.84' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='199.57' cy='250.67' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='205.57' y='245.67' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='262.74' cy='271.36' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='268.74' y='266.36' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>5</text>
+<circle cx='265.18' cy='273.12' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='271.18' y='268.12' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>5</text>
+<circle cx='230.20' cy='268.62' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='236.20' y='263.62' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='238.44' cy='268.97' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='244.44' y='263.97' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='301.87' cy='282.56' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='307.87' y='277.56' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>5</text>
+<circle cx='304.30' cy='284.32' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='310.30' y='279.32' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>5</text>
+<circle cx='168.00' cy='179.33' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='174.00' y='174.33' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='172.94' cy='228.33' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='178.94' y='223.33' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='175.38' cy='230.08' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='181.38' y='225.08' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='172.87' cy='209.46' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='178.87' y='204.46' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<circle cx='162.57' cy='72.76' r='6' fill='none' stroke='#2a6fdb' stroke-width='2'/><text x='168.57' y='67.76' font-size='9' fill='#2a6fdb' font-family='Arial,Helvetica,sans-serif'>4</text>
+<rect x='123.92' y='225.99' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='133.92' y='224.99' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>3</text>
+<rect x='132.98' y='231.01' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='142.98' y='230.01' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>3</text>
+<rect x='114.33' y='173.46' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='124.33' y='172.46' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>3</text>
+<rect x='120.94' y='178.77' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='130.94' y='177.77' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>3</text>
+<rect x='178.82' y='258.30' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='188.82' y='257.30' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>4</text>
+<rect x='326.93' y='319.97' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='336.93' y='318.97' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>5</text>
+<rect x='312.41' y='309.49' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='322.41' y='308.49' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>5</text>
+<rect x='376.19' y='320.65' width='8' height='8' fill='#e07b00' fill-opacity='0.75'/><text x='386.19' y='319.65' font-size='9' fill='#e07b00' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M175.66,283.44 L171.16,291.94 L180.16,291.94 Z' fill='#1a9e5a'/><text x='181.66' y='283.44' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>4</text>
+<path d='M245.74,304.82 L241.24,313.32 L250.24,313.32 Z' fill='#1a9e5a'/><text x='251.74' y='304.82' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M119.66,262.90 L115.16,271.40 L124.16,271.40 Z' fill='#1a9e5a'/><text x='125.66' y='262.90' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>3</text>
+<path d='M111.72,260.77 L107.22,269.27 L116.22,269.27 Z' fill='#1a9e5a'/><text x='117.72' y='260.77' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>3</text>
+<path d='M229.89,291.61 L225.39,300.11 L234.39,300.11 Z' fill='#1a9e5a'/><text x='235.89' y='291.61' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>4</text>
+<path d='M127.52,273.17 L123.02,281.67 L132.02,281.67 Z' fill='#1a9e5a'/><text x='133.52' y='273.17' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>3</text>
+<path d='M345.10,344.29 L340.60,352.79 L349.60,352.79 Z' fill='#1a9e5a'/><text x='351.10' y='344.29' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M306.78,343.10 L302.28,351.60 L311.28,351.60 Z' fill='#1a9e5a'/><text x='312.78' y='343.10' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M358.19,344.60 L353.69,353.10 L362.69,353.10 Z' fill='#1a9e5a'/><text x='364.19' y='344.60' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M366.05,345.86 L361.55,354.36 L370.55,354.36 Z' fill='#1a9e5a'/><text x='372.05' y='345.86' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M301.98,316.67 L297.48,325.17 L306.48,325.17 Z' fill='#1a9e5a'/><text x='307.98' y='316.67' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M323.95,343.89 L319.45,352.39 L328.45,352.39 Z' fill='#1a9e5a'/><text x='329.95' y='343.89' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>5</text>
+<path d='M170.86,278.62 L166.36,287.12 L175.36,287.12 Z' fill='#1a9e5a'/><text x='176.86' y='278.62' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>4</text>
+<path d='M241.73,294.59 L237.23,303.09 L246.23,303.09 Z' fill='#1a9e5a'/><text x='247.73' y='294.59' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>4</text>
+<path d='M135.45,275.30 L130.95,283.80 L139.95,283.80 Z' fill='#1a9e5a'/><text x='141.45' y='275.30' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>3</text>
+<path d='M467.14,351.25 L462.64,359.75 L471.64,359.75 Z' fill='#1a9e5a'/><text x='473.14' y='351.25' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>6</text>
+<path d='M450.31,349.89 L445.81,358.39 L454.81,358.39 Z' fill='#1a9e5a'/><text x='456.31' y='349.89' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>6</text>
+<path d='M475.85,352.16 L471.35,360.66 L480.35,360.66 Z' fill='#1a9e5a'/><text x='481.85' y='352.16' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>6</text>
+<path d='M508.28,352.24 L503.78,360.74 L512.78,360.74 Z' fill='#1a9e5a'/><text x='514.28' y='352.24' font-size='9' fill='#1a9e5a' font-family='Arial,Helvetica,sans-serif'>7</text>
+<rect x='560' y='50' width='14' height='14' fill='#2a6fdb'/><text x='580' y='62' font-size='13' font-family='Arial,Helvetica,sans-serif'>exact_bb</text>
+<rect x='560' y='74' width='14' height='14' fill='#e07b00'/><text x='580' y='86' font-size='13' font-family='Arial,Helvetica,sans-serif'>geo_heuristic</text>
+<rect x='560' y='98' width='14' height='14' fill='#1a9e5a'/><text x='580' y='110' font-size='13' font-family='Arial,Helvetica,sans-serif'>metaheuristic</text>
+<text x='560' y='150' font-size='11' font-family='Arial,Helvetica,sans-serif'>número junto al punto</text><text x='560' y='165' font-size='11' font-family='Arial,Helvetica,sans-serif'>= recargas</text>
+</svg>
